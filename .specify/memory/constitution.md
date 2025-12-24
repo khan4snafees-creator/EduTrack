@@ -1,55 +1,38 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report: Version change: none → 1.0.0; Added sections: Role-Based Access Control, Modular Architecture, Security First, Offline Tolerance, Additional Constraints, Development Workflow; Templates requiring updates: none (generic references) -->
+# School Management System Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Role-Based Access Control
+All access to system features and data must be controlled through roles with clearly defined permissions. Users are assigned roles that limit their actions to authorized functions only.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Rationale: Ensures security, compliance with data protection regulations, and prevents unauthorized access to sensitive student information.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. Modular Architecture
+The system shall be designed with independent, interchangeable modules that can be developed, tested, and deployed separately.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+Rationale: Facilitates scalability, maintainability, and allows for incremental feature development without disrupting the entire system.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Security First
+Security considerations must be integrated into every component, including encryption of data at rest and in transit, secure authentication mechanisms, and regular security audits.
 
-### [PRINCIPLE_6_NAME]
+Rationale: Protects against data breaches, ensures privacy of student and staff data, and maintains trust in the system.
 
+### IV. Offline Tolerance
+The system must support offline operations for critical functions, with automatic synchronization of data when connectivity is restored.
 
-[PRINCIPLE__DESCRIPTION]
+Rationale: Enables functionality in areas with unreliable internet, ensuring continuity of educational processes.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Additional Constraints
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+The system must comply with educational data standards (e.g., FERPA in the US), use modern web technologies for accessibility, and support multiple languages for diverse user bases.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Development follows agile methodologies with regular code reviews, automated testing, and continuous integration. All changes must pass security scans before deployment.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Amendments to this constitution require approval from the project lead and documentation of rationale. Versioning follows semantic versioning. Compliance with principles must be verified in all pull requests.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-24 | **Last Amended**: 2025-12-24
